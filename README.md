@@ -1,4 +1,21 @@
-﻿![banner](assets/banner.jpeg)
+
+ 
+ 
+ 
+# personal fork of ExeUbot
+## Features:
+- easy add remove people from allowlist and denylist without typing out their id just  by sending them a command /addwlu /rmwlu
+- no more massage spam now instead of replying for many actions it edits the previous message without cluttering chats
+
+ 
+ 
+ 
+ 
+ 
+ ### Original description:
+ 
+ 
+ ![banner](assets/banner.jpeg)
 
 <a href="https://polar.sh/EXE-Official/EXEUbot"><img src="https://polar.sh/embed/seeks-funding-shield.svg?org=EXE-Official&repo=EXEUbot" alt="Seek Funding Shield"/></a>
 ![GitHub Repo stars](https://img.shields.io/github/stars/EXE-Official/EXEUbot)
